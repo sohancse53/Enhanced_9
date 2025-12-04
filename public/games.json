@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknown's Battle Ground: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/KcwyJwtZ/pubg.jpg",
+    "category": "FPS",
+    "downloadLink": "https://wallpapers.com/images/hd/hd-pubg-male-character-cover-go20ghrcj4ybxhvq.jpg",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton",
+    "news": "New season rewards released.",
+    "offers": "Free crate on first login."
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/fz10Lv7T/callof-Duty.webp",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile brings iconic maps and modes from the franchise to mobile with intense PvP and battle royale action.",
+    "ratings": "4.6",
+    "developer": "Activision",
+    "news": "New weapon skins added.",
+    "offers": "Battle Pass discount available."
+  },
+  {
+    "id": "3",
+    "title": "Free Fire",
+    "coverPhoto": "https://i.ibb.co.com/sdzS6x5V/freefire.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com/",
+    "description": "Free Fire is a survival shooter game where players face off against 49 others in a 10-minute battle for victory.",
+    "ratings": "4.4",
+    "developer": "Garena",
+    "news": "New character teased.",
+    "offers": "Daily diamond bonus."
+  },
+  {
+    "id": "4",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/qM3HhNF0/genshin.webp",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Genshin Impact is an open-world action RPG featuring elemental combat, exploration, and a rich fantasy storyline.",
+    "ratings": "4.7",
+    "developer": "HoYoverse",
+    "news": "New region preview dropped.",
+    "offers": "Primogem login rewards."
+  },
+  {
+    "id": "5",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/r2hH3DjD/coc.webp",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Clash of Clans is a strategy game where players build villages, train troops, and battle others for resources and trophies.",
+    "ratings": "4.6",
+    "developer": "Supercell",
+    "news": "New troop balancing update.",
+    "offers": "Gold pass sale live."
+  },
+  {
+    "id": "6",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co.com/0jQTyVM4/amongUs.webp",
+    "category": "Party",
+    "downloadLink": "https://innersloth.com/gameAmongUs.php",
+    "description": "Among Us is a multiplayer game of teamwork and betrayal where players work together — unless you're the imposter.",
+    "ratings": "4.3",
+    "developer": "Innersloth",
+    "news": "New roles update available.",
+    "offers": "Free cosmetics weekend."
+  },
+  {
+    "id": "7",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/rfTYmv3W/minecraft-mobs-uh52xefk605jdmm6.webp",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a block-building sandbox game that encourages creativity, exploration, and survival in limitless worlds.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios",
+    "news": "New biome snapshot revealed.",
+    "offers": "Marketplace skins discount."
+  },
+  {
+    "id": "8",
+    "title": "Valorant",
+    "coverPhoto": "https://i.ibb.co.com/1fGrJHrB/valorant-fade-agent-reveal-bcfbjm08gz4bqosz.webp",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a tactical shooter that combines precise gunplay with unique agent abilities in intense 5v5 battles.",
+    "ratings": "4.7",
+    "developer": "Riot Games",
+    "news": "New agent abilities leaked.",
+    "offers": "Bundle price drop today."
+  },
+  {
+    "id": "9",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co.com/0RHxL3pH/asphalpt.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt 9: Legends delivers high-octane racing action with real-world cars, dynamic graphics, and stunning tracks.",
+    "ratings": "4.5",
+    "developer": "Gameloft",
+    "news": "New car event announced.",
+    "offers": "Nitro pack 20% off."
+  },
+  {
+    "id": "10",
+    "title": "League of Legends: Wild Rift",
+    "coverPhoto": "https://i.ibb.co.com/ZpPDxXtD/Lo-L-740x416.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://wildrift.leagueoflegends.com/",
+    "description": "Wild Rift is a mobile version of League of Legends with fast-paced 5v5 gameplay and deep strategic mechanics.",
+    "ratings": "4.6",
+    "developer": "Riot Games",
+    "news": "New champion preview released.",
+    "offers": "Season start rewards."
+  }
+]
